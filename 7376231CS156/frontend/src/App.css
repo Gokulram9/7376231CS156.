@@ -1,0 +1,26 @@
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+.app-header {
+  max-width: 30rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.app-header h1 {
+  margin: 0 0 1rem;
+  font-size: 2rem;
+}
+
+.app-header p {
+  margin: 0;
+  line-height: 1.6;
+}
