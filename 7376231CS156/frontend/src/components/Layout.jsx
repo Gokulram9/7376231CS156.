@@ -4,13 +4,11 @@ import {
   ListItemIcon, ListItemText, ListItemButton, Box, Badge,
   Divider, IconButton, Avatar
 } from '@mui/material';
-import { 
-  Notifications as NotificationsIcon, 
-  Star as PriorityIcon, 
-  Settings as SettingsIcon,
-  Dashboard as DashboardIcon,
-  History as HistoryIcon
-} from '@mui/icons-material';
+import NotificationsIcon from '@mui/icons-material/Notifications';
+import PriorityIcon from '@mui/icons-material/Star';
+import SettingsIcon from '@mui/icons-material/Settings';
+import DashboardIcon from '@mui/icons-material/Dashboard';
+import HistoryIcon from '@mui/icons-material/History';
 
 const drawerWidth = 260;
 

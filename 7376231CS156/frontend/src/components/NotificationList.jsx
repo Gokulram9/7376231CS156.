@@ -4,11 +4,9 @@ import {
   Select, MenuItem, FormControl, InputLabel, 
   Stack, Button, Alert, Pagination
 } from '@mui/material';
-import { 
-  FilterList as FilterIcon,
-  Refresh as RefreshIcon,
-  CheckCircleOutline as DoneIcon
-} from '@mui/icons-material';
+import FilterIcon from '@mui/icons-material/FilterList';
+import RefreshIcon from '@mui/icons-material/Refresh';
+import DoneIcon from '@mui/icons-material/CheckCircle';
 import NotificationCard from './NotificationCard';
 import logger from '../services/logger';
 

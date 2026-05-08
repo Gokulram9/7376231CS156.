@@ -3,14 +3,12 @@ import {
   Card, CardContent, Typography, Box, Chip, 
   IconButton, Tooltip, Stack, alpha 
 } from '@mui/material';
-import { 
-  CheckCircle as ViewedIcon, 
-  RadioButtonUnchecked as NewIcon,
-  School as PlacementIcon,
-  EmojiEvents as ResultIcon,
-  Event as EventIcon,
-  MoreVert as MoreIcon
-} from '@mui/icons-material';
+import ViewedIcon from '@mui/icons-material/CheckCircle';
+import NewIcon from '@mui/icons-material/RadioButtonUnchecked';
+import PlacementIcon from '@mui/icons-material/School';
+import ResultIcon from '@mui/icons-material/EmojiEvents';
+import EventIcon from '@mui/icons-material/Event';
+import MoreIcon from '@mui/icons-material/MoreVert';
 import { formatDistanceToNow } from 'date-fns';
 
 const TYPE_CONFIG = {
